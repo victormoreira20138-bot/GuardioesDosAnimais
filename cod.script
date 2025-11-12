@@ -1,0 +1,30 @@
+// Filtro de animais por espécie
+const filtroBtns = document.querySelectorAll('[data-specie]');
+const cards = document.querySelectorAll('.card-animal');
+
+filtroBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const especie = btn.getAttribute('data-specie');
+
+    filtroBtns.forEach(b => b.classList.remove('ativo'));
+    btn.classList.add('ativo');
+
+    cards.forEach(card => {
+      if (especie === 'todos' || card.dataset.specie === especie) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+
+// Mensagem ao enviar formulário de contato
+const form = document.querySelector('form');
+if (form) {
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+    form.reset();
+  });
+}

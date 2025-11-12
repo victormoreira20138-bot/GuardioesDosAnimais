@@ -1,0 +1,533 @@
+/* RESET BÁSICO */
+
+* {
+margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+
+}
+
+
+
+html {
+
+scroll-behavior: smooth;
+
+}
+
+
+
+body {
+
+font-family: 'Segoe UI', sans-serif;
+
+background-color: #f9f9f9;
+ color: #333;
+ line-height: 1.6;
+
+}
+
+
+
+/* CONTAINER PADRÃO */
+
+.container {
+
+width: 90%;
+
+ max-width: 1200px;
+
+ margin: auto;
+
+ padding: 60px 0;
+
+}
+
+
+/*CABEÇALHO*/
+
+
+.header {
+
+background-color: #ffffff;
+
+border-bottom: 1px solid #eee;
+
+padding: 20px 0;
+
+position: sticky;
+
+top: 0;
+
+z-index: 999;
+
+}
+
+
+
+.logo {
+ font-size: 24px;
+
+font-weight: bold;
+
+color: #e36414;
+
+}
+
+
+
+.nav ul {
+
+display: flex;
+ gap: 20px;
+
+list-style: none;
+
+}
+
+
+
+.nav a {
+text-decoration: none;
+
+color: #333;
+ font-weight: 500;
+
+transition: color 0.3s;
+
+}
+
+
+
+.nav a:hover {
+
+color: #e36414;
+
+}
+
+
+
+
+/* HERO / BANNER */
+
+.hero {
+
+background: url('IMG/cachorro-e-gato.jpg') center/cover no-repeat;
+ color: white;
+
+text-align: center;
+
+padding: 100px 20px;
+
+}
+
+
+
+.hero-text h2 {
+ font-size: 2.5rem;
+ margin-bottom: 15px;
+color:#e36414;
+}
+
+
+
+.hero-text p {
+
+font-size: 1.2rem;
+
+margin-bottom: 20px;
+color: #e36414;
+}
+
+
+
+.btn {
+ background-color: #e36414;
+ color: white;
+ padding: 12px 24px;
+ border: none;
+
+font-size: 1rem;
+
+border-radius: 5px;
+
+cursor: pointer;
+
+text-decoration: none;
+
+}
+
+
+
+.btn:hover {
+
+ background-color: #cf4a06;
+
+}
+
+
+
+.btn-secundario {
+ display: inline-block;
+
+ margin-top: 20px;
+ color: #e36414;
+ font-weight: bold;
+
+ text-decoration: underline;
+
+}
+
+
+
+/* SEÇÃO SOBRE */
+
+.sobre p {
+
+ max-width: 800px;
+
+margin-bottom: 40px;
+
+}
+
+
+
+.valores {
+
+ display: flex;
+
+ gap: 30px;
+
+justify-content: space-around;
+ text-align: center;
+
+}
+
+
+
+.valores div h3 {
+ font-size: 2rem;
+
+color: #e36414;
+
+}
+
+
+
+/* ANIMAIS PARA ADOÇÃO */
+
+.grid-animais {
+
+ display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+gap: 30px;
+
+ margin-top: 40px;
+
+}
+
+
+
+.animal-card {
+
+ background-color: #fff;
+ border-radius: 8px;
+ overflow: hidden;
+
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+ transition: transform 0.2s;
+
+}
+
+
+
+.animal-card:hover {
+
+ transform: scale(1.03);
+
+}
+
+
+
+.animal-card img {
+
+ width: 100%;
+
+ height: 200px;
+
+ object-fit: cover;
+ background-position: center;
+ background-size: cover;
+
+}
+
+
+
+.animal-card h3 {
+
+ margin: 15px;
+
+ font-size: 1.3rem;
+
+}
+
+
+
+.animal-card p {
+
+ margin: 0 15px 15px;
+
+}
+
+
+
+.animal-card button {
+
+ margin: 0 15px 15px;
+
+ padding: 10px;
+
+ background-color: #e36414;
+
+ border: none;
+
+ color: white;
+
+ cursor: pointer;
+
+ border-radius: 5px;
+
+ width: calc(100% - 30px);
+
+}
+
+
+
+.animal-card button:hover {
+
+ background-color: #cf4a06;
+
+}
+
+
+
+/* COMO AJUDAR */
+
+.ajuda .formas-ajuda {
+
+ display: grid;
+
+ grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+gap: 30px;
+
+}
+
+
+
+.ajuda h3 {
+
+ color: #e36414;
+
+ margin-bottom: 10px;
+
+}
+
+
+
+/* DEPOIMENTOS */
+
+.depoimentos blockquote {
+
+ background: #fff3e0;
+
+ border-left: 5px solid #e36414;
+
+ padding: 20px;
+
+ margin: 20px 0;
+
+ font-style: italic;
+
+}
+
+
+
+.depoimentos footer {
+
+ margin-top: 10px;
+
+ font-weight: bold;
+
+ text-align: right;
+
+}
+
+
+
+/* FAQ */
+
+.faq details {
+
+ background: #fff;
+
+ padding: 15px 20px;
+
+ border: 1px solid #eee;
+
+ border-radius: 5px;
+
+ margin-bottom: 10px;
+
+}
+
+
+
+.faq summary {
+
+ cursor: pointer;
+
+ font-weight: bold;
+
+}
+
+
+
+/* CONTATO */
+
+.contato form {
+
+ display: flex;
+
+ flex-direction: column;
+
+ gap: 15px;
+
+ margin-top: 20px;
+
+}
+
+
+
+.contato input,
+
+.contato textarea {
+
+ padding: 12px;
+
+ border: 1px solid #ccc;
+
+ border-radius: 5px;
+
+ font-family: inherit;
+
+}
+
+
+
+.contato button {
+
+ width: 200px;
+
+ background-color: #e36414;
+
+ color: white;
+
+padding: 12px;
+
+ border: none;
+
+ cursor: pointer;
+
+ border-radius: 5px;
+
+}
+
+
+
+.contato button:hover {
+
+ background-color: #cf4a06;
+
+}
+
+
+
+/* RODAPÉ */
+
+.footer {
+
+ background-color: #333;
+
+ color: #eee;
+
+padding: 40px 0;
+
+ text-align: center;
+
+}
+
+
+
+.footer .social a {
+
+ color: #e36414;
+
+margin: 0 10px;
+
+ text-decoration: none;
+
+}
+.contato {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  border-top: 2px solid #e0e0e0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.contato h2 {
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.contato p {
+  color: #555;
+  margin-bottom: 20px;
+  font-size: 1.1em;
+}
+
+.botao-formulario {
+  display: inline-block;
+  background-color: #cf4a06;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.botao-formulario:hover {
+  background-color: #256c46;
+}
+
+.info-contato {
+  margin-top: 30px;
+  font-size: 1em;
+}
+
+.info-contato a {
+  color: #2e8b57;
+  text-decoration: none;
+}
+
+.info-contato a:hover {
+  text-decoration: underline;
+}
+
+
